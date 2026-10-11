@@ -1,0 +1,34 @@
+Source: kde-meta
+Section: metapackages
+Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.7.4
+
+Package: kde-meta
+Architecture: any
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ dolphin,
+ kate,
+ plasma-desktop,
+ systemsettings,
+Recommends:
+ alsa-topology-conf,
+ alsa-ucm-conf,
+ cifs-utils,
+ ffmpegthumbs,
+ gwenview,
+ kimageformat6-plugins,
+ kio-extras,
+ kscreen,
+ mpv,
+ okular,
+ phonon4qt6-backend-null,
+ plasma-nm,
+ plasma-pa,
+ rtkit,
+ wireplumber,
+ xdg-utils,
+Description: KDE meta-package
