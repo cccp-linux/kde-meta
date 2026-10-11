@@ -6,7 +6,7 @@ Build-Depends:
 Standards-Version: 4.7.4
 
 Package: kde-meta
-Architecture: any
+Architecture: all
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
