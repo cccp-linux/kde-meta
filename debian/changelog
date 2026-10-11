@@ -1,3 +1,9 @@
+kde-meta (0.2) unstable; urgency=medium
+
+  * d/control: fix arch
+
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Sun, 11 Oct 2026 11:10:39 -0400
+
 kde-meta (0.1) unstable; urgency=medium
 
   * Add Debian packaging
