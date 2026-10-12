@@ -1,3 +1,10 @@
+kde-meta (0.3) unstable; urgency=medium
+
+  * Add start-up script
+  * d/control: depend on more packages
+
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Sun, 11 Oct 2026 21:52:53 -0400
+
 kde-meta (0.2) unstable; urgency=medium
 
   * d/control: fix arch
