@@ -14,8 +14,10 @@ Depends:
 Recommends:
  bluedevil,
  cifs-utils,
+ desktop-file-utils,
  dolphin,
  ffmpeg,
+ ffmpegthumbs,
  fonts-courier-nerd,
  fonts-freefont-otf,
  fonts-hack,
@@ -40,4 +42,5 @@ Recommends:
  plasma-systemmonitor,
  rtkit,
  systemsettings,
+ xdg-utils,
 Description: KDE meta-package
