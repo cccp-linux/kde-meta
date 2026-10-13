@@ -1,3 +1,11 @@
+kde-meta (0.4) unstable; urgency=medium
+
+  * Install config files
+  * Add missing d/install
+  * d/control: slim down
+
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Tue, 13 Oct 2026 12:15:19 -0400
+
 kde-meta (0.3) unstable; urgency=medium
 
   * Add start-up script
