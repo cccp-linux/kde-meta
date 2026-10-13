@@ -34,7 +34,6 @@ Recommends:
  kscreen,
  mpv,
  okular,
- phonon4qt6-backend-null,
  pipewire-audio,
  plasma-nm,
  plasma-pa,
