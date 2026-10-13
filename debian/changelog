@@ -1,3 +1,9 @@
+kde-meta (0.6) unstable; urgency=medium
+
+  * d/control: re-add several deps
+
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Tue, 13 Oct 2026 15:53:18 -0400
+
 kde-meta (0.5) unstable; urgency=medium
 
   * d/control: install default backend
