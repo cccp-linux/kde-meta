@@ -55,6 +55,7 @@ Recommends:
  systemsettings,
  upower,
  wpasupplicant,
+ xdg-desktop-portal-kde,
  xdg-utils,
  yt-dlp,
 Description: KDE meta-package
