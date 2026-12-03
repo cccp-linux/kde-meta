@@ -43,6 +43,8 @@ Recommends:
  konsole,
  kscreen,
  mpv,
+ network-manager,
+ network-manager-tui,
  okular,
  pipewire-audio,
  plasma-nm,
