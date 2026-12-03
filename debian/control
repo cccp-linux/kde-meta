@@ -13,6 +13,7 @@ Depends:
  plasma-workspace,
 Recommends:
  bluedevil,
+ breeze-gtk-theme,
  cifs-utils,
  desktop-file-utils,
  dolphin,
@@ -29,6 +30,7 @@ Recommends:
  fonts-symbols-nerd,
  gwenview,
  kate,
+ kde-config-gtk-style,
  kde-config-screenlocker,
  kimageformat6-plugins,
  kio-extras,
