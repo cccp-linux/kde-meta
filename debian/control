@@ -23,6 +23,7 @@ Recommends:
  fonts-freefont-otf,
  fonts-hack,
  fonts-liberation,
+ fonts-noto-color-emoji,
  fonts-open-sans,
  fonts-roboto,
  fonts-roboto-mono,
