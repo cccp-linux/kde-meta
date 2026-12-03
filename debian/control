@@ -29,6 +29,7 @@ Recommends:
  fonts-symbols-nerd,
  gwenview,
  kate,
+ kde-config-screenlocker,
  kimageformat6-plugins,
  kio-extras,
  kio-fuse,
