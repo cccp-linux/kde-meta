@@ -50,9 +50,11 @@ Recommends:
  plasma-systemmonitor,
  power-profiles-daemon,
  powerdevil,
+ quickjs,
  rtkit,
  systemsettings,
  upower,
  wpasupplicant,
  xdg-utils,
+ yt-dlp,
 Description: KDE meta-package
