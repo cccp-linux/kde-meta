@@ -40,10 +40,11 @@ Recommends:
  plasma-nm,
  plasma-pa,
  plasma-systemmonitor,
- powerdevil,
  power-profiles-daemon,
+ powerdevil,
  rtkit,
  systemsettings,
+ upower,
  wpasupplicant,
  xdg-utils,
 Description: KDE meta-package
